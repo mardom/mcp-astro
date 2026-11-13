@@ -1,0 +1,16 @@
+# Standalone cloned MANNA repository (git@github.com:mardom/manna.git)
+manna/
+
+# Downloaded FITS cutouts
+stamps_decals/
+*.fits
+*.fits.fz
+
+# Python / Jupyter environments & caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
