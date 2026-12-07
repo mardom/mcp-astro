@@ -1,10 +1,14 @@
 # Standalone cloned MANNA repository (git@github.com:mardom/manna.git)
 manna/
 
-# Downloaded FITS cutouts
+# Downloaded FITS cutouts and large DELVE-MC catalog tables
 stamps_decals/
+stamps_large_decaps/
+stamps_delve_mc/
+delve_mc_catalog/
 *.fits
 *.fits.fz
+*.parquet
 
 # Python / Jupyter environments & caches
 .ipynb_checkpoints/
